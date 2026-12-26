@@ -1,8 +1,8 @@
-# BOSS直聘精投求职 Skill / BOSS Zhipin Precision Job Search Skill
+# BOSS直聘精准投递求职 Skill / BOSS Zhipin Precision Job Search Skill
 
-**中文**：给用 Muse（或其他 AI Agent）找工作的人。一套"不海投、逐岗打分、话术先行"的打法：先把规则和话术定死，再让 AI 执行。AI 负责筛岗、打招呼、按题库回复 HR；面试和薪资永远由本人拍板。
+**中文**：给用 Muse（或其他 AI Agent）找工作的人。一套"精准投递、逐岗评估、话术先行"的打法：先把规则和话术定死，再让 AI 执行。AI 负责筛岗、打招呼、按题库回复 HR；面试和薪资永远由本人拍板。
 
-**English**: For job seekers using Muse (or any AI agent). A precision playbook for BOSS Zhipin: no mass-applying, score every posting, fix your rules and scripts first, then let the agent execute. The agent screens postings, sends greetings and answers HR from a prepared QA bank; interviews and salary always stay with you.
+**English**: For job seekers using Muse (or any AI agent). A precision playbook for BOSS Zhipin: targeted applications with structured scoring, fix your rules and scripts first, then let the agent execute. The agent screens postings, sends greetings and answers HR from a prepared QA bank; interviews and salary always stay with you.
 
 ## 怎么用 / How to use
 

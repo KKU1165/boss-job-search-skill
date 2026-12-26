@@ -1,8 +1,8 @@
-# BOSS直聘精投求职（可分享版）/ BOSS Zhipin Precision Job Search Skill
+# BOSS直聘精准投递求职（可分享版）/ BOSS Zhipin Precision Job Search Skill
 
-**中文**：一套"不海投、逐岗打分、话术先行"的 BOSS直聘求职打法，来自一次真实求职的实测复盘。核心思想：**先把规则和话术定死，再让 AI 执行**；AI 负责筛岗、打招呼、按题库回复，面试和薪资永远由本人拍板。
+**中文**：一套"精准投递、逐岗评估、话术先行"的 BOSS直聘求职打法，来自一次真实求职的实测复盘。核心思想：**先把规则和话术定死，再让 AI 执行**；AI 负责筛岗、打招呼、按题库回复，面试和薪资永远由本人拍板。
 
-**English**: A precision job-search playbook for BOSS Zhipin (China's leading hiring platform), distilled from a real job hunt. No mass-applying: score every posting, fix your rules and scripts first, then let your AI agent execute. The agent screens postings, sends greetings and answers HR from a prepared QA bank — interviews and salary always stay with you.
+**English**: A precision job-search playbook for BOSS Zhipin (China's leading hiring platform), distilled from a real job hunt. Targeted applications, structured scoring, scripts first, fix your rules and scripts first, then let your AI agent execute. The agent screens postings, sends greetings and answers HR from a prepared QA bank — interviews and salary always stay with you.
 
 ## 第一次使用：先建三份文件（没建完不开工）
 
@@ -29,7 +29,7 @@
 - **看详情页 JD，不看列表标签**（标签的学历/年限经常不准）
 - 硬门槛先过：学历不够、要驾照/自备车、要没有的证书、夜班、排除的岗位类型——直接淘汰不打分；JD 里出现 985/211/双一流 按本科硬门槛处理
 - 打分权重：**职责匹配度最高**——职责没真正做过的岗，标题再好也不合格；其次 HR 活跃度（今天/昨天活跃优先，一个月没登录的跳过）；再看发布时间
-- 同一家公司一天最多投 2-3 个高度匹配的岗，**不为凑数海投**
+- 同一家公司一天最多投 2-3 个高度匹配的岗，**不为凑数而投**
 
 ## 打招呼与发简历
 
@@ -41,7 +41,7 @@
 
 ## 回复 HR
 
-- 先读话外音：HR 真正担心什么，就答什么，简短、口语化、用本人口吻
+- 先读潜台词：HR 真正担心什么，就答什么，简短、口语化、用本人口吻
 - 只用题库里的话术，不临场发挥、不编造经历/证书/日期
 - **面试约时间和薪资：停下报本人，不自行回复**
 - 已读未回 = 不合适，不追问、不补发
@@ -56,13 +56,13 @@
 - 没新消息就沉默，不发空报告
 - 本人说暂停/接管：立刻停手，定时任务停用；本人说恢复才重启
 
-## 避坑清单（实测）
+## 注意事项（实测复盘）
 
-- 不要装 GitHub 上的自动海投工具：与精投规则冲突，且有账号风控风险
+- 不要装 GitHub 上的自动批量投递工具：与精准投递规则冲突，且有账号风控风险
 - 附件简历只留一份最新版，旧版删掉，免得 HR 拿到过期简历
 - 在线简历与 PDF 简历保持一致，改一处同步另一处
 - 话术相同不是风控特征，别为"防检测"逐岗改开场白
-- 每句话发出前想一遍话外音，目标 90 分以上再发
+- 每句话发出前想一遍潜台词，目标 90 分以上再发
 
 ## 网站
 
